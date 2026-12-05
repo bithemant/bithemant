@@ -123,6 +123,36 @@ My portfolio website brings together selected projects, technical interests, and
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📅 Rosterly — Smart Roster Management
+
+A shared monthly planning workspace for multi-brand operations teams — deterministic roster generation, validation, draft versioning and role-based access.
+
+- Monthly scheduling from coverage, eligibility, availability and capacity
+- Validation that blocks publishing a roster with errors
+- CSV and Excel import with a validation preview
+- Next.js, TypeScript and PostgreSQL
+
+<a href="https://github.com/bithemant/rosterly-smart-roster">Explore repository →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚖️ Flask-Based Load Balancer
+
+A Flask load balancer distributing requests across three backend servers with round-robin routing — plus a playable Minesweeper game.
+
+- Thread-safe round-robin server selection
+- Active-connection tracking per server
+- Proxies GET and POST with a 10-second timeout
+- Returns 503 when no backend is available
+
+<a href="https://github.com/bithemant/Flask-Based-Load-Balancer">Explore repository →</a>
+
+</td>
+</tr>
 </table>
 
 ## Tools I Work With
