@@ -108,6 +108,9 @@ A collection of scripts and command-line utilities for practical automation and 
 
 A Flask-based honeypot simulation with a virtual file system and shell environment for logging interactions.
 
+- Virtual shell with flag-based CTF scoring and a live leaderboard
+- Admin dashboard with live command logs and session controls
+
 <a href="https://github.com/bithemant/Honeypot-Virtualization-System">Explore repository →</a>
 
 </td>
