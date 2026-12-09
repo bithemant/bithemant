@@ -172,7 +172,7 @@ A Flask load balancer distributing requests across three backend servers with ro
 
 **AI/ML and developer tools**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,docker&theme=dark" alt="PyTorch, TensorFlow, OpenCV, Git, GitHub, Docker"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,git,github,docker,kubernetes&theme=dark" alt="PyTorch, TensorFlow, OpenCV, Git, GitHub, Docker, Kubernetes"/>
 
 </div>
 
@@ -183,6 +183,7 @@ A Flask load balancer distributing requests across three backend servers with ro
 - **Technical Head — Zero Day Club:** technical club responsibilities and community involvement.
 - **IoT internship:** exposure to Internet of Things concepts and practical workflows.
 - **HackersForYou internship:** technical internship experience.
+- **Cybersecurity Intern — Tutelr (Aug–Nov 2023):** cloud security, digital forensics and incident response, penetration testing, and blue teaming.
 
 ## Highlights
 
