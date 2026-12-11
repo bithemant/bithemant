@@ -6,6 +6,7 @@
   <a href="https://www.bit-hemant.me"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/></a>
   <a href="mailto:HS169827@GMAIL.COM"><img src="https://img.shields.io/badge/CONTACT-Say%20Hello-24212F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hemant"/></a>
   <a href="https://github.com/bithemant"><img src="https://img.shields.io/badge/GITHUB-Projects%20%26%20Code-24212F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
+  <a href="https://www.linkedin.com/in/hemant-singh-61a465247/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
 </p>
 
 **INFORMATION TECHNOLOGY STUDENT · SOFTWARE ENGINEERING · APPLIED AI/ML · COMPUTER VISION**
@@ -217,6 +218,7 @@ Interested in software development, applied AI/ML, computer vision, or collabora
 
 <a href="https://www.bit-hemant.me">Portfolio</a> ·
 <a href="https://github.com/bithemant">GitHub</a> ·
+<a href="https://www.linkedin.com/in/hemant-singh-61a465247/">LinkedIn</a> ·
 <a href="mailto:HS169827@GMAIL.COM">Email</a>
 
 </div>
