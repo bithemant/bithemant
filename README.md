@@ -75,8 +75,8 @@ A Rock Paper Scissors game using camera-based hand-gesture recognition.
 
 A Flask-based analytics application for exploring Excel/CSV data and visualizing business information.
 
-- Drill-down and roll-up
-- Slice and dice operations
+- Click a point in the 3D chart to drill down into the matching source rows
+- Slice, Dice and Pivot chart operations in the browser
 - Data handling with Pandas and NumPy
 - Interactive visualizations with Plotly
 
