@@ -150,8 +150,9 @@ A Flask load balancer distributing requests across three backend servers with ro
 
 - Thread-safe round-robin server selection
 - Active-connection tracking per server
-- Proxies GET and POST with a 10-second timeout
-- Returns 503 when no backend is available
+- Proxies GET and POST with a 10-second timeout, skipping a dead backend and trying the next one
+- Passes backend redirects and response headers through to the client instead of following them
+- Returns 503 only when every backend is down
 
 <a href="https://github.com/bithemant/Flask-Based-Load-Balancer">Explore repository →</a>
 
