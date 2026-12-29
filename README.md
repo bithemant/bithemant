@@ -10,6 +10,11 @@
   <a href="https://www.linkedin.com/in/hemant-singh-61a465247/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
 </p>
 
+<p>
+  <img src="https://img.shields.io/github/followers/bithemant?label=Followers&style=flat&color=7C3AED" alt="GitHub followers"/>
+  <img src="https://komarev.com/ghpvc/?username=bithemant&label=Profile%20views&color=7C3AED&style=flat" alt="Profile views"/>
+</p>
+
 **INFORMATION TECHNOLOGY STUDENT · SOFTWARE ENGINEERING · APPLIED AI/ML · COMPUTER VISION**
 
 *Learning by building practical software and intelligent systems.*
@@ -39,10 +44,12 @@ I’m an Information Technology student interested in building practical softwar
 
 A dental-image analysis and learning platform focused on panoramic dental (OPG) images.
 
-- 31-point anatomical landmark detection
-- Forensic dental age-estimation research
+- Panoramic radiograph landmark detection and visualization (**implemented**)
+- AI-assisted diagnosis workflow for dental review (**implemented**)
+- Student learning tools: quizzes, landmark drawing practice, and a RAG assistant for questions about uploaded study files
+- RAG model access can be configured with a Gemini, Claude, or ChatGPT API key
+- Forensic dental age estimation (**in progress**)
 - FDI tooth identification, tooth segmentation, and pulp segmentation
-- Student learning activities, landmark quizzes, and drawing-based assessment
 
 <sub>Computer vision · Deep learning · Dental imaging</sub>
 
