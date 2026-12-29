@@ -4,6 +4,7 @@
 
 <p>
   <a href="https://www.bit-hemant.me"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio"/></a>
+  <a href="https://github.com/bithemant/Dental-Vision-AI"><img src="https://img.shields.io/badge/FEATURED_REPO-Dental%20Vision%20AI-1F6FEB?style=for-the-badge&logo=github&logoColor=white" alt="Dental Vision AI repository"/></a>
   <a href="mailto:HS169827@GMAIL.COM"><img src="https://img.shields.io/badge/CONTACT-Say%20Hello-24212F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Hemant"/></a>
   <a href="https://github.com/bithemant"><img src="https://img.shields.io/badge/GITHUB-Projects%20%26%20Code-24212F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories"/></a>
   <a href="https://www.linkedin.com/in/hemant-singh-61a465247/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
@@ -34,7 +35,7 @@ I’m an Information Technology student interested in building practical softwar
 
 ### 🦷 Dental Vision AI
 
-<a href="https://www.bit-hemant.me"><img src="https://raw.githubusercontent.com/bithemant/bithemant/main/assets/dental-vision-ai.svg" width="100%" alt="Conceptual illustration for Dental Vision AI"/></a>
+<a href="https://github.com/bithemant/Dental-Vision-AI"><img src="https://raw.githubusercontent.com/bithemant/bithemant/main/assets/dental-vision-ai.svg" width="100%" alt="Conceptual illustration for Dental Vision AI — open the public repository"/></a>
 
 A dental-image analysis and learning platform focused on panoramic dental (OPG) images.
 
@@ -45,9 +46,9 @@ A dental-image analysis and learning platform focused on panoramic dental (OPG) 
 
 <sub>Computer vision · Deep learning · Dental imaging</sub>
 
-<a href="https://www.bit-hemant.me">View portfolio →</a>
+<a href="https://github.com/bithemant/Dental-Vision-AI">Explore the public repository →</a> · <a href="https://www.bit-hemant.me">View portfolio</a>
 
-<sub>Illustration is conceptual, not a real radiograph or model output.</sub>
+<sub>Conceptual project artwork; it is not a real radiograph or model output.</sub>
 
 </td>
 <td width="50%" valign="top">
